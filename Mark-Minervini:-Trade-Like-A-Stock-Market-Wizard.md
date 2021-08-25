@@ -2,7 +2,7 @@
 - Base Counting: get in base 1-2, get out base 4-5
 - Volume: mostly big green, smaller red
 - Earnings: look for strong quarterly earnings to get in, then an inability to sustain them to get out
-- concentrated, no more than 8-12 positions, no more than 20-25% position sizes, no more than 1.25-2.5% risk with stop, 2.5% is the max if you are really on top of things with experience, at max you can take a 25% position with the stop no more than 10% away from entry
+- concentrated, no more than 8-12 positions, no more than 20-25% position sizes, no more than 1.25-2.5% risk with stop, 2.5% is the max if you are really on top of things with experience, at max you can take a 25% position with the stop no more than 10% away from entry. on average, you should not be risking more than 1.25%
 - no margin, usually less than 50% invested at a time
 
 ![](https://docplayer.net/docs-images/68/59064826/images/97-0.jpg)
