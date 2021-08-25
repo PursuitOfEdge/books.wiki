@@ -17,6 +17,8 @@
 
 ![](https://docplayer.net/docs-images/68/59064826/images/238-0.jpg)
 
+![](https://docplayer.net/docs-images/68/59064826/images/228-0.jpg)
+
 ---
 
 - P/E ratios are useless (41)
