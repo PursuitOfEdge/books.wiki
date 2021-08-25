@@ -3,6 +3,8 @@
 - Volume: mostly big green, smaller red
 - Earnings: look for strong quarterly earnings to get in, then an inability to sustain them to get out
 
+![](https://dailymedia.investagrams.com/investadaily/2019/06/Base-Counting-MAC.jpg)
+
 ---
 
 - P/E ratios are useless (41)
