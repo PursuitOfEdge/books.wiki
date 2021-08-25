@@ -7,6 +7,16 @@
 
 ![](https://docplayer.net/docs-images/68/59064826/images/97-1.jpg)
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZpA15VthzTSXE4AY8lbI9eagh7UKiVV8NNg&usqp=CAU)
+
+![](https://rgarg333.files.wordpress.com/2018/07/trade2-79.jpg?w=782)
+
+![](https://rgarg333.files.wordpress.com/2018/07/trade2-69.jpg?w=782)
+
+![](https://docplayer.net/docs-images/68/59064826/images/214-0.jpg)
+
+![](https://docplayer.net/docs-images/68/59064826/images/238-0.jpg)
+
 ---
 
 - P/E ratios are useless (41)
