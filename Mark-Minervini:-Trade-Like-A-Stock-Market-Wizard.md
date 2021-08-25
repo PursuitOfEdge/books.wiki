@@ -1,6 +1,6 @@
 - Trend Template: in stage 2 uptrend
 - Base Counting: get in base 1-2, get out base 4-5
-- Earnings: look for strong quarterly earnings, then an inability to sustain them
+- Earnings: look for strong quarterly earnings to get in, then an inability to sustain them to get out
 
 ---
 
