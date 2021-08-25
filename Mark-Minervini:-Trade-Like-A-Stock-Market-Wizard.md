@@ -3,7 +3,9 @@
 - Volume: mostly big green, smaller red
 - Earnings: look for strong quarterly earnings to get in, then an inability to sustain them to get out
 
-![](https://dailymedia.investagrams.com/investadaily/2019/06/Base-Counting-MAC.jpg)
+![](https://docplayer.net/docs-images/68/59064826/images/97-0.jpg)
+
+![](https://docplayer.net/docs-images/68/59064826/images/97-1.jpg)
 
 ---
 
