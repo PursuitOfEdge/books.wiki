@@ -1,5 +1,6 @@
 - Trend Template: in stage 2 uptrend
 - Base Counting: get in base 1-2, get out base 4-5
+- Volume: mostly big green, smaller red
 - Earnings: look for strong quarterly earnings to get in, then an inability to sustain them to get out
 
 ---
