@@ -1,3 +1,9 @@
+- in stage 2 uptrend
+- get in base 1-2, get out base 4-5
+- look for strong quarterly earnings, then an inability to sustain them
+
+---
+
 - P/E ratios are useless (41)
 - look for leaders instead of looking for bargains (43)
 - many of the biggest winning stocks in history traded at 30,40x earnings before their biggest advance (44)
