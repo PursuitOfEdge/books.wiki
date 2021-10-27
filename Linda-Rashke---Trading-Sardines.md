@@ -31,3 +31,6 @@
 - Chapter 18: My Name is int he phone book
   - Tony Crabel works with holding times of less than 2-3 days p.122
   - **> Professionals often develop concentration and consistency from other disciplines**
+- Chapter 19: It's a profit deal!
+  - Linda backed 16 traders over 3 decades and only one made money: Bob Buran
+  - Bob Buran trades a momentum long-only strategy based on the previous day high/low that stays in trades anywhere from 1-3 days, the magic is in the stock selection looking for things that trade through
