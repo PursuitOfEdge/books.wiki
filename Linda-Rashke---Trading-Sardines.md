@@ -23,9 +23,11 @@
   - Program 2: futures
   - Program 3: p.104 daily and weekly pinballs, five fingers, Antis, black trade, 1-3 day patterns based on LBR310 and divergences near and into a Keltner channel on bot/mid/top
   - Program 4: call/put spreads at extremes
-  - **>the longer the holding time, the greater the risk**
+  - **> the longer the holding time, the greater the risk**
 - Chapter 16: Queen of Spades
   - 1) Protect your capital
   - 2) Protect open profits
   - 3) Set loss limits from your high point in equity, only give back so much
-- 
+- Chapter 18: My Name is int he phone book
+  - Tony Crabel works with holding times of less than 2-3 days p.122
+  - **> Professionals often develop concentration and consistency from other disciplines**
