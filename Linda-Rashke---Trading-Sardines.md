@@ -46,3 +46,7 @@
   - **"> Correct Mistakes Immediately" and "Winners Admit Errors" p.220
 - Chapter 41: bulls and bears make money, pigs get slaughtered
   - emphasis of "getting smaller" and "lower size until your sleeping point" - Livermore in order to trade and recover a drawdown, stay in the game
+- Chapter 45: What do you do for fun?
+  - Linda was so stressed out with high cortisol levels that she stopped producing hormones
+  - emphasizes getting at least 7.5 hours of sleep a night
+  - talked about 2 interns who traded opposite strategies: one traded BBands countertrend midday when volume was low and the trend couldn't push it, the other traded MACD early in the morning both on SP 5-min charts
