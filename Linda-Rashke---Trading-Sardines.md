@@ -32,5 +32,15 @@
   - Tony Crabel works with holding times of less than 2-3 days p.122
   - **> Professionals often develop concentration and consistency from other disciplines**
 - Chapter 19: It's a profit deal!
-  - Linda backed 16 traders over 3 decades and only one made money: Bob Buran
-  - Bob Buran trades a momentum long-only strategy based on the previous day high/low that stays in trades anywhere from 1-3 days, the magic is in the stock selection looking for things that trade through
+  - Linda backed 16 traders over 3 decades and only one made money: Bob Buran, with a volatility breakout system
+  - Bob Buran trades a momentum long-only strategy based on the previous day high/low that stays in trades anywhere from 1-3 days, thce magic is in the stock selection looking for things that trade through
+- Chapter 22: Moving up the big leagues 
+  - the 3/10 buy divergence was her staple but there was a problem with it p.153
+  - momentum oscillators are useless in consolidations when there is too much price bar overlap
+  - if there is a low ADX, which measure the amount of price bar overlap, toss them out the window because there are no swings to measure
+  - trades with the same size # but adjusts the stop
+  - does not keep resting stops in the market but definitely uses mental stops
+- Chapter 28: Mr. Bill
+  - Linda had a stint as a bodybuilder and this chapter emphasizes exercise as a base, consistency, rituals, writing down goals, tracking progress
+- Chapter 32: Enter Enter Enter
+  - **"> Correct Mistakes Immediately" and "Winners Admit Errors" p.220
