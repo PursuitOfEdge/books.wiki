@@ -43,7 +43,7 @@
 - Chapter 28: Mr. Bill
   - Linda had a stint as a bodybuilder and this chapter emphasizes exercise as a base, consistency, rituals, writing down goals, tracking progress
 - Chapter 32: Enter Enter Enter
-  - **"> Correct Mistakes Immediately" and "Winners Admit Errors" p.220
+  - **"> Correct Mistakes Immediately" and "Winners Admit Errors" p.220**
 - Chapter 41: bulls and bears make money, pigs get slaughtered
   - emphasis of "getting smaller" and "lower size until your sleeping point" - Livermore in order to trade and recover a drawdown, stay in the game
 - Chapter 45: What do you do for fun?
