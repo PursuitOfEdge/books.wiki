@@ -28,5 +28,7 @@ Tom Basso
 - had an equity that started $130k and turned to $500k in one month and then gave up 80% of it, after that he decided it was better to just have manageable swings and keep a balance each day
 - says if he handed someone a black box system that worked, that person wouldn't be able to trade it because they aren't comfortable with the system
 - next 1000 trades, once lost -15% in his big portfolio overnight and it didn't bother him at all, he was just "curious" how that could happen
+- thinks of trading in scores of years, might have a bad year might have a good year you would have seen it all by the end 
 - does a lot of mental rehearsals and plays in his head of what the worst could be, thinks of his life as a movie, as in watching a movie himself and not taking it too seriously like a horror movie
 - he started signals -> risk management -> psychology but in the end he thinks it should be the opposite, psychology -> risk management -> signals
+- if he retired he would basically just be doing the same thing as he does now, just with assistants when he wants to go on vacation
