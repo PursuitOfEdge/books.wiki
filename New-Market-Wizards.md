@@ -32,3 +32,18 @@ Tom Basso
 - does a lot of mental rehearsals and plays in his head of what the worst could be, thinks of his life as a movie, as in watching a movie himself and not taking it too seriously like a horror movie
 - he started signals -> risk management -> psychology but in the end he thinks it should be the opposite, psychology -> risk management -> signals
 - if he retired he would basically just be doing the same thing as he does now, just with assistants when he wants to go on vacation
+
+Linda Rashke
+- trades short-term
+- strongest skill is picking entries
+- waits for the rubber band to stretch as far as possible (mean reversion)
+- good trades last up to 10 days, but usually gets out after 2 or 3
+- doesn't set price targets, just goes by feel 
+- believes in chaos theory, how you can predict short-term but not long-term, and how you can predict price direction but not magnitude
+- when she has a bad trade, she doesn't just dump it immediately, she waits for a bit and tends to get a better price because the whole reason she got in was because it was overdone
+- says her smallest positions end up her biggest losers cause she neglects them
+- trades too many markets which leads to sloppiness
+- 70% win rate
+- 450/200 win/loss size
+- believes she can see patterns better than most people due to her studying music/piano very young
+- feels like if she gave away all her secrets it wouldn't help because most people can't control their emotions or follow a system 
