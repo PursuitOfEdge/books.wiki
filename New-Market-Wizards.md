@@ -13,4 +13,4 @@ William Eckhardt
 - thinks indicators like RSI are worthless - "what they make during market consolidations, they lose during trends"
 - if he were to start over, he would focus more on money management. never risk more than 2% per trade
 - "you can't go broke taking profits" - actually he says that's how they DO go broke, where amateurs go broke taking large losses, pros go broke taking small profits
-- when he was first trading soybeans, he lost -50% of his equity in 5 minutes, then he cut his size
+- when he was first trading soybeans, he lost -50% of his equity in 5 minutes, then of course reduced position size to recover
