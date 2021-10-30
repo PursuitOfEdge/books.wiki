@@ -16,3 +16,7 @@ William Eckhardt
 - when he was first trading soybeans, he lost -50% of his equity in 5 minutes, then of course reduced position size to recover
 - believes that the most fundamental principle of successful trading is cut your losses, let your profits run. and that people instinctively go against this and really struggle with because it's uncomfortable, but it's the right thing to do
 - Howard Seidler: "you need to have the persistence to stay with your ideas day after day, month after month, year after year, which is hard work" "if you're following your rules, even if you lost money, you haven't performed poorly as a trader, the probabilities will work out"
+
+Stanley Druckenmiller
+- him and Soros hold a core group of stocks long, a core group of stocks short, and then use leverage to SP futures, bonds, and currencies
+- believes in preserving capital and hitting home runs, really pressing positions with big leverage when confident 
