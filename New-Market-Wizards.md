@@ -14,3 +14,4 @@ William Eckhardt
 - if he were to start over, he would focus more on money management. never risk more than 2% per trade
 - "you can't go broke taking profits" - actually he says that's how they DO go broke, where amateurs go broke taking large losses, pros go broke taking small profits
 - when he was first trading soybeans, he lost -50% of his equity in 5 minutes, then of course reduced position size to recover
+- believes that the most fundamental principle of successful trading is cut your losses, let your profits run. and that people instinctively go against this and really struggle with because it's uncomfortable, but it's the right thing to do
