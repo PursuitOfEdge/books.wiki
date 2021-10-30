@@ -46,4 +46,22 @@ Linda Raschke
 - 70% win rate
 - 450/200 win/loss size
 - believes she can see patterns better than most people due to her studying music/piano very young
-- feels like if she gave away all her secrets it wouldn't help because most people can't control their emotions or follow a system 
+- feels like if she gave away all her secrets it wouldn't help because most people can't control their emotions or follow a system
+
+Victor Sperandeo
+- throughout his entire career, placed a greater emphasis on loss avoidance than scoring large gains
+- never finished the credits for his college degree, but read 2500 books on markets
+- played poker as a kid, memorizing the odds for all the card combinations
+- the median swing in the Dow during a bull market is 20%, so if the market is up over 20%, start looking for correction
+- his definition of bear market: minimum of 6 months and -15% decline
+- if market has risen 20%, even if still bullish, he has a max 50% position size (sounds like a lot) because it is at its median peak over the years
+- losses are always predetermined so that he can measure his risk, always knows where to get out before getting in
+- taking a loss never affects him, because he never takes big losses
+- when trading very large, the position should make money instantaneously, else you get out asap. you gotta stay in business because if you don't you can't make money
+- over a 5-year period, he trained 38 people and taught them everything he knew, and only 5 were able to make money
+- the best trader he trained was a high school dropout who didn't know the alphabet, bomb exploded near him in Vietnam and shrapnel in his pancreas, due to his experiences he was always afraid of everything, so he cut losses quickly
+- also trained a guy with 188 IQ and knew everything on Jeopardy but never made any money
+- thinks smart people struggle because they rarely make mistakes and they rationalize, but in trading you have to admit your mistakes
+- thinks most of his trainees failed because they lacked emotional discipline, he could do it over again he would pick people just based on psychological traits, the ability to admit mistakes and take losses quickly, and not abandon their game plan
+- in 1929-1932 and 1973-1974, worst bear markets, buy-n-hold would have lost 75-95% and would have bankrupted people
+- 
