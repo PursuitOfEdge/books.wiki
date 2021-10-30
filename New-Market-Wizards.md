@@ -33,7 +33,7 @@ Tom Basso
 - he started signals -> risk management -> psychology but in the end he thinks it should be the opposite, psychology -> risk management -> signals
 - if he retired he would basically just be doing the same thing as he does now, just with assistants when he wants to go on vacation
 
-Linda Rashke
+Linda Raschke
 - trades short-term
 - strongest skill is picking entries
 - waits for the rubber band to stretch as far as possible (mean reversion)
