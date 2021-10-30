@@ -64,4 +64,9 @@ Victor Sperandeo
 - thinks smart people struggle because they rarely make mistakes and they rationalize, but in trading you have to admit your mistakes
 - thinks most of his trainees failed because they lacked emotional discipline, he could do it over again he would pick people just based on psychological traits, the ability to admit mistakes and take losses quickly, and not abandon their game plan
 - in 1929-1932 and 1973-1974, worst bear markets, buy-n-hold would have lost 75-95% and would have bankrupted people
+- when out of sync with the market/taking a string of losses, just cut back position size, like baseball Ty Cobb just make contact with the ball until you get your confidence back
+- the single reason people lose money is because they don't cut their losses short and don't treat it like a business
+- likes trendlines (says most people draw them incorrectly), failure tests of previous highs or breaks of them
+- trendline goes from lowest low to highest low immediately preceding highest high
+- 1989 crash - the market had been up for 200 days without an immediately downtrend, versus the historical median of 107 days, the market was up over 24%, studies show 7/8 times it will correct that carried prices below that point, the changes of the market moving higher are very low
 - 
