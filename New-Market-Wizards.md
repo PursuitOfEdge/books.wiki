@@ -85,3 +85,10 @@ Blair Hull
 - option sellers have the advantage over options buyers
 - his strategy is basically just tracking theoretical/relative value and buying the underpriced ones, selling the overpriced ones
 - good chess/bridge players would make good options traders
+- reduce position size when losing e.g. when down -50%, your size should be cut in half
+
+Jeff Yass
+- win rate is about 55%
+- says to focus on big gains over probability and to bet bigger when there is a higher probability of success
+- never trades directionally 
+- if you don't diversify you're literally throwing away money, even if it reduces return, it reduces the risk EVEN MORE, so ALWAYS diversify 
