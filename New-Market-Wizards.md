@@ -22,8 +22,10 @@ Stanley Druckenmiller
 - believes in preserving capital and hitting home runs, really pressing positions with big leverage when confident 
 
 Tom Basso
+- highly recommends keeping your day job as you figure out trading
 - claimed by Jack as the most zen trader and role model with how relaxed he is
 - he first trade was a losing corn trade and his stomach turned
+- lost money for like 5 years but never gave up and still had the confidence that he would make it one day
 - he missed a trade that would've turned $5k into $35k cause his fam came to visit and after that never missed a trade again
 - had an equity that started $130k and turned to $500k in one month and then gave up 80% of it, after that he decided it was better to just have manageable swings and keep a balance each day
 - says if he handed someone a black box system that worked, that person wouldn't be able to trade it because they aren't comfortable with the system
