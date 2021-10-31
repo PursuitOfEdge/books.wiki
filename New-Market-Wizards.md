@@ -73,14 +73,15 @@ Victor Sperandeo
 - 1989 crash - the market had been up for 200 days without an immediately downtrend, versus the historical median of 107 days, the market was up over 24%, studies show 7/8 times it will correct that carried prices below that point, the changes of the market moving higher are very low
 
 Blair Hull
-- says you can still make money blackjack card counting today, it's what he'd do if he didn't already have money
-- says it's not the mathematical ability, but the discipline to follow an edge that leads to winning
+- you can still make money blackjack card counting today, it's what he'd do if he didn't already have money
+- it's not the mathematical ability, but the discipline to follow an edge that leads to winning
 - playing in a team helps with discipline that's hard to do alone
 - there are very few people with the skills to get an edge, then far fewer who can withstand losses emotionally and will still stick with the system, probably only 1/500 has the discipline to be successful
 - team approach bet size 1/50 of capital so $1000 => $20
 - talks about small edge over many times, play the edge as much as possible
 - trades mostly delta zero/neutral
 - infrequent directional bets, but when they do they are usually opposite a big news event and at maximum panic
-- says covered calls are a really bad idea, just sell instead
-- says option sellers have the advantage over options buyers
+- covered calls are a really bad idea, just sell instead
+- option sellers have the advantage over options buyers
 - his strategy is basically just tracking theoretical/relative value and buying the underpriced ones, selling the overpriced ones
+- good chess/bridge players would make good options traders
