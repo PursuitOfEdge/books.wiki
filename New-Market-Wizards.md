@@ -86,6 +86,7 @@ Blair Hull
 - his strategy is basically just tracking theoretical/relative value and buying the underpriced ones, selling the overpriced ones
 - good chess/bridge players would make good options traders
 - reduce position size when losing e.g. when down -50%, your size should be cut in half
+- people who obsess about being good traders/showing off tend not to actually be the best traders cause they are too ego-driven 
 
 Jeff Yass
 - win rate is about 55%
