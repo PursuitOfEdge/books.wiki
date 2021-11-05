@@ -1,1 +1,11 @@
-adf
+- his wife describes his entire life, his hobbies, and living with her as Mr. Serenity
+- "What are my clients going to look like, and how can I provide them with something that I think they will hire me for and keep me o the books for a long period of time?"
+- mentions how CTAs would do 50% in a year, then lose 20%, then 60%, then another 27% down. says these kind of drawdowns are too much for most people to handle. they must be hiring people, firing people, and it must be a chaotic business
+- thanks to a silver trade he missed that ended up being a huge winner, he will never miss an other trade again
+- but there was a time where his portfolio went from $100k to $500k and he was watching silver every day, he felt he was too emotionally attached and cut back 
+- #1 is psychology and position size + volatility risk management is a far away #2
+- thinks about how everything just keeps going up in a bad way, post-apocalyptic, and wonders how anyone but the top %1 (profitable traders) will have any idea what to do with their money
+- accepts responsibility for everything that happens so he can control it 
+- mentions the best trend trades come with high vola
+- be around for the long term, have a 30 year career like him, then you end up at all the conferences and everyone knows you anyway just because you survived
+- makes fun of short volatility: would be something like selling naked options, you sell them far enough out and vast majority of the time it expires worthless and you make money, then you have Long-Term Capital scenario and it blows up and kills them with the leverage - so he doesn't like mean reversion in general it seems 
