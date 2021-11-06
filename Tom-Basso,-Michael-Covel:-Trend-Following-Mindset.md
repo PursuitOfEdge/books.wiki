@@ -31,4 +31,7 @@
 - every position should not be too big, or too small, but meaningful
 - he doesn't believe in walk-forward, in-sample out-of-sample, etc. stuff because it's just a weird concept. he thinks it makes more sense to just look at simple stuff like ATR(20) because it changes every day and is closer to what you'd actually do when trading
 - says that markets have to move, and therefore trend followers will capture that, and in esp with all the fed QE and crazy memes in the future there will certainly be more volatility and prices will move more, so bigger and more trends to capture. trend following will always work
+- has limits for margin-to-equity, volatility-to-equity, risk-to-equity
+- TrendStat was ran at about 1-2% per position for a lot of things
+- has this thing called "existing controls" when here loosens the risk on a position as it starts moving in the right direction, so it has room to move
 - 
