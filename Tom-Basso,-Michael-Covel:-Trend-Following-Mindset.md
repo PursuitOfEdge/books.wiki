@@ -10,3 +10,25 @@
 - mentions the best trend trades come with high vola
 - be around for the long term, have a 30 year career like him, then you end up at all the conferences and everyone knows you anyway just because you survived
 - makes fun of short volatility: would be something like selling naked options, you sell them far enough out and vast majority of the time it expires worthless and you make money, then you have Long-Term Capital scenario and it blows up and kills them with the leverage - so he doesn't like mean reversion in general it seems 
+
+## Q&A with Mr. Serenity
+- Alan Watts
+  - "If money was no object, what would you do? How would you manifest your desires? How would you unfold your life?"
+  - "How can you structure your life differently, and think about it early on? How do you avoid getting stuck on the treadmill?
+- Tom Basso says the answer is just what he does right now. and if he was given even more money to do more than what he does right now, he'd still just do what he does right now
+- Mentions happiness is a choice, and even if you had all the money, you could still do stuff to stress yourself out and make your life miserable e.g. get divorced 4 times or something, so make the choice today
+- he starts each day with "i can't wait to attack it" 
+- exits: trailing stop
+- Ed Seykota's objective when he gets into a trade is that it will go "to the moon", hopes he can be in that trade for life, obviously hasn't happened, but you get the idea
+- scans with some fundamentals too like high dividend yield, PE ratio, would rather buy something a little cheaper than pricey
+- hedges by short selling SPY for short periods of time
+- neutral state: if he has a good day, he thinks of the bad times, if he has a bad day, he thinks of the good times
+- he says the most useful thing in dealing with drawdown is observing the market frequently and asking "did the strategy perform how it was supposed to today?" e.g. if it's a sideways market, we can expect to do not great, but will just wait for the next trend
+- he peels off positions as he goes to keep volatility the same, so he manages risk with both position size % and vola on the overall portfolio
+- he looks at 3 main things: 1. dollars of risk, 2. volatility risk, 3. margin risk. and he does them the exact same e.g. volatility is just ATR(20) then calculate the percentage like you would calculate percent allocation
+- if any risk limits are exceeded, he sells off positions until he gets back to normal
+- you can fixed levels for all of these, and at the initially entry, cause when things are running your way a bit of volatility is fine and actually what you want 
+- every position should not be too big, or too small, but meaningful
+- he doesn't believe in walk-forward, in-sample out-of-sample, etc. stuff because it's just a weird concept. he thinks it makes more sense to just look at simple stuff like ATR(20) because it changes every day and is closer to what you'd actually do when trading
+- says that markets have to move, and therefore trend followers will capture that, and in esp with all the fed QE and crazy memes in the future there will certainly be more volatility and prices will move more, so bigger and more trends to capture. trend following will always work
+- 
