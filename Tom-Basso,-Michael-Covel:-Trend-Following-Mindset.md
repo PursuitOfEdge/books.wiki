@@ -43,3 +43,4 @@
 - he's used some of the same strategies since 1984
 - TrendStat's flagship fund: Market Math - 6 diff portfolios that ranged from commodity options, 2 different approaches in currencies, 2 diff in futures, 1 in mutual fund timing, all diff kinds of trend following. some only had a 28% win rate. would rebalance monthly taking allocation from the strong strategies to the weak strategies to create a steady performance e.g. so they would take money out of the equity highs and put more into the ones with drawdown 
 - his worst daily loss trading futures a -6% day on oil, in which he thought "huh that's interesting" 
+- he analyzed a bunch of CTAs and saw they were pretty correlated, made/lost money at the same time, and more more during high volatility months, made less/lost during low volatility months 
