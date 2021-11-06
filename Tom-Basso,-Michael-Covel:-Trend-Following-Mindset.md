@@ -41,3 +41,4 @@
 - TrendStat win rate ranged from 28%-40%, realistically 36%-37%, averaging around 33%, so he would expect to lose every 2 out of 3 trades and the 1 winner would be bigger than the losses
 - thinks of losing in trading as breathing out, as in people just want to breathe in cause they need air/winning money, but part of the process is breathing out too/losing
 - he's used some of the same strategies since 1984
+- TrendStat's flagship fund: Market Math - 6 diff portfolios that ranged from commodity options, 2 different approaches in currencies, 2 diff in futures, 1 in mutual fund timing, all diff kinds of trend following. some only had a 28% win rate. would rebalance monthly taking allocation from the strong strategies to the weak strategies to create a steady performance
