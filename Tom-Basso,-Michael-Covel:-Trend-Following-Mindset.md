@@ -1,5 +1,5 @@
 ## Enjoy the Ride
-- his wife describes his entire life, his hobbies, and living with her as Mr. Serenity
+- his wife describes his entire life, his hobbies, and living with her as very calm, process
 - "What are my clients going to look like, and how can I provide them with something that I think they will hire me for and keep me o the books for a long period of time?"
 - mentions how CTAs would do 50% in a year, then lose 20%, then 60%, then another 27% down. says these kind of drawdowns are too much for most people to handle. they must be hiring people, firing people, and it must be a chaotic business
 - thanks to a silver trade he missed that ended up being a huge winner, he will never miss an other trade again
