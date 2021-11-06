@@ -34,4 +34,10 @@
 - has limits for margin-to-equity, volatility-to-equity, risk-to-equity
 - TrendStat was ran at about 1-2% per position for a lot of things, mentions running for him and his wife at a little more than 1%
 - has this thing called "existing controls" when here loosens the risk on a position by about double as it starts moving in the right direction, so it has room to move
+
+## Brain Teasers
+- Tom Basso was imagining the worst and doing stoicism before it was cool
+- "If you're not afraid of losing small amounts of money, you're almost invincible"
+- TrendStat win rate ranged from 28%-40%, realistically 36%-37%, averaging around 33%, so he would expect to lose every 2 out of 3 trades and the 1 winner would be bigger than the losses
+- thinks of losing in trading as breathing out, as in people just want to breathe in cause they need air/winning money, but part of the process is breathing out too/losing
 - 
