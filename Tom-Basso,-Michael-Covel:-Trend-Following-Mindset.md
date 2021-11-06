@@ -39,5 +39,6 @@
 - Tom Basso was imagining the worst and doing stoicism before it was cool
 - "If you're not afraid of losing small amounts of money, you're almost invincible"
 - TrendStat win rate ranged from 28%-40%, realistically 36%-37%, averaging around 33%, so he would expect to lose every 2 out of 3 trades and the 1 winner would be bigger than the losses
+- he's used some of the same strategies since 1984
 - thinks of losing in trading as breathing out, as in people just want to breathe in cause they need air/winning money, but part of the process is breathing out too/losing
 - 
