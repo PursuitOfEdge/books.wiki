@@ -1,10 +1,10 @@
-Bill Lipschutz
+## Bill Lipschutz
 - "i don't think you can consistently be a winning trader if you're banking on being right more than 50 percent of the time. you have to figure out how to make money being right only 20 to 30 percent of the time." 
 - thinks the trait of winning trades is pretty much just hard work, dedication, commitment. obsession with improving their craft. then intelligence helps a bit
 - says he would trade for free because he loves the game
 - his first experience was turning a $12k inheritance into $250k over 4 years but then blew the account in a few days due to overleverage 
 
-William Eckhardt
+## William Eckhardt
 - doesn't believe intelligence helps much
 - talks a lot about evolution and how the markets make us feel and how the comfortable thing is the wrong thing
 - "call of the countertend" - he really hates countertrend it seems and says the whole buy weakness/sell strength, higher win rates, smaller profits, is doomed to failure
@@ -17,11 +17,11 @@ William Eckhardt
 - believes that the most fundamental principle of successful trading is cut your losses, let your profits run. and that people instinctively go against this and really struggle with because it's uncomfortable, but it's the right thing to do
 - Howard Seidler: "you need to have the persistence to stay with your ideas day after day, month after month, year after year, which is hard work" "if you're following your rules, even if you lost money, you haven't performed poorly as a trader, the probabilities will work out"
 
-Stanley Druckenmiller
+## Stanley Druckenmiller
 - him and Soros hold a core group of stocks long, a core group of stocks short, and then use leverage to SP futures, bonds, and currencies
 - believes in preserving capital and hitting home runs, really pressing positions with big leverage when confident 
 
-Tom Basso
+## Tom Basso
 - highly recommends keeping your day job as you figure out trading
 - claimed by Jack as the most zen trader and role model with how relaxed he is
 - he first trade was a losing corn trade and his stomach turned
@@ -35,7 +35,7 @@ Tom Basso
 - he started signals -> risk management -> psychology but in the end he thinks it should be the opposite, psychology -> risk management -> signals
 - if he retired he would basically just be doing the same thing as he does now, just with assistants when he wants to go on vacation
 
-Linda Raschke
+## Linda Raschke
 - trades short-term
 - strongest skill is picking entries
 - waits for the rubber band to stretch as far as possible (mean reversion)
@@ -50,7 +50,7 @@ Linda Raschke
 - believes she can see patterns better than most people due to her studying music/piano very young
 - feels like if she gave away all her secrets it wouldn't help because most people can't control their emotions or follow a system
 
-Victor Sperandeo
+## Victor Sperandeo
 - throughout his entire career, placed a greater emphasis on loss avoidance than scoring large gains
 - never finished the credits for his college degree, but read 2500 books on markets
 - played poker as a kid, memorizing the odds for all the card combinations
@@ -72,7 +72,7 @@ Victor Sperandeo
 - trendline goes from lowest low to highest low immediately preceding highest high
 - 1989 crash - the market had been up for 200 days without an immediately downtrend, versus the historical median of 107 days, the market was up over 24%, studies show 7/8 times it will correct that carried prices below that point, the changes of the market moving higher are very low
 
-Blair Hull
+## Blair Hull
 - you can still make money blackjack card counting today, it's what he'd do if he didn't already have money
 - it's not the mathematical ability, but the discipline to follow an edge that leads to winning
 - playing in a team helps with discipline that's hard to do alone
@@ -88,7 +88,7 @@ Blair Hull
 - reduce position size when losing e.g. when down -50%, your size should be cut in half
 - people who obsess about being good traders/showing off tend not to actually be the best traders cause they are too ego-driven 
 
-Jeff Yass
+## Jeff Yass
 - win rate is about 55%
 - says to focus on big gains over probability and to bet bigger when there is a higher probability of success
 - never trades directionally 
