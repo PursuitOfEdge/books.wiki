@@ -59,4 +59,4 @@ Dec -14
 - position size 2%
 - Jerry Parker noted the best trends initially start at low volatility then breakout to higher volatility
 - pyramid every 1N move up to 5 times, start a 1/2N stop first day, then change to 2N stop
-- every -10% dd => -20% size
+- every -10% dd => -20% size; 2% -> 1.6% -> 1.28%
