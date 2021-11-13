@@ -60,3 +60,4 @@ Dec -14
 - Jerry Parker noted the best trends initially start at low volatility then breakout to higher volatility
 - pyramid every 1N move up to 5 times, start a 1/2N stop first day, then change to 2N stop
 - every -10% dd => -20% size; 2% -> 1.6% -> 1.28%
+- if you're down -20% dd, you should be trading at about 40%-50% of your original size 
