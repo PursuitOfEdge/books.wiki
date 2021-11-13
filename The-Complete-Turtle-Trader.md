@@ -45,4 +45,10 @@ Dec -14
 - the Turtles were taught not to fixate on when they entered a market. they were taught to worry about when they will exit
 - don't try to predict how long a trend either up or down will last. it is impossible
 - measuring volatility was critical for the Turtles. most people then and today ignore it in their trading
+
+## The Rules
+- it is better to risk taking many small losses than missing one large profit
+- it didn't matter how much the loss was on any one trade, but it was important they limited the loss on the whole portfolio
+- entry: 50d high breakout/low breakdown, 20d (4wk) high breakout/low breakdown
+- exit: 10d (2w) low breakdown/high breakout (opposite of entry)
 - 
