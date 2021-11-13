@@ -51,4 +51,12 @@ Dec -14
 - it didn't matter how much the loss was on any one trade, but it was important they limited the loss on the whole portfolio
 - entry: 50d high breakout/low breakdown, 20d (4wk) high breakout/low breakdown
 - exit: 10d (2w) low breakdown/high breakout (opposite of entry)
-- filter: don't take the breakout if the last breakout signal was a winner 
+- filter: don't take the breakout if the last breakout signal was a winner, but if it was a 2N loss, they could take it
+- system 2: 50d (11wk) braekout
+- put half of the money in each system
+- complicated rules are mental masturbation, math-turbation - Ed Seykota
+- exit: 2*ATR(20) trailing stop
+- position size 2%
+- Jerry Parker noted the best trends initially start at low volatility then breakout to higher volatility
+- pyramid every 1N move up to 5 times, start a 1/2N stop first day, then change to 2N stop
+- every -10% dd => -20% size
