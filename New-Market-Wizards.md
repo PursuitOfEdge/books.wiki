@@ -95,10 +95,15 @@
 - if you don't diversify you're literally throwing away money, even if it reduces return, it reduces the risk EVEN MORE, so ALWAYS diversify 
 
 ## Monroe Trout
+https://the7circles.uk/monroe-trout-best-return-low-risk-can-buy
 - risk management: never lose more than -1.5% on a trade, -4% in a day, -10% in a month
 - aims for +30% CAGR at -10% maxDD
-- has achieved +60% CAGR and -8% maxDD over 5 years
+- has achieved +67% CAGR and -8% maxDD, profitable 87% months
+- has 95% of his net worth in his funds, rents his condo and drives a cheap car
 - really enjoys and is passionate about trading, says if he didn't do it he would quit the next day. gives himself 10 vacation days a year and never takes them. believes good things have a price to pay
 - uses systems, but says half of his performance return is due to his discretionary entries and exits, from his experience trading on the floor
 - if he gave 10 CTAs his exact system, most of them would not make money 
 - says most people place their stops a tick or two above the low and the high, and he literally moves the market to hit them
+- holding periods are a day up to a week 
+- trades about a dozen models
+- believes the best trader is the one with the highest daily sharpe ratio at the end of the year
