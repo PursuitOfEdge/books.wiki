@@ -93,3 +93,12 @@
 - says to focus on big gains over probability and to bet bigger when there is a higher probability of success
 - never trades directionally 
 - if you don't diversify you're literally throwing away money, even if it reduces return, it reduces the risk EVEN MORE, so ALWAYS diversify 
+
+## Monroe Trout
+- risk management: never lose more than -1.5% on a trade, -4% in a day, -10% in a month
+- aims for +30% CAGR at -10% maxDD
+- has achieved +60% CAGR and -8% maxDD over 5 years
+- really enjoys and is passionate about trading, says if he didn't do it he would quit the next day. gives himself 10 vacation days a year and never takes them. believes good things have a price to pay
+- uses systems, but says half of his performance return is due to his discretionary entries and exits, from his experience trading on the floor
+- if he gave 10 CTAs his exact system, most of them would not make money 
+- says most people place their stops a tick or two above the low and the high, and he literally moves the market to hit them
