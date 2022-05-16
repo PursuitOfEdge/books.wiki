@@ -109,3 +109,4 @@ https://the7circles.uk/monroe-trout-best-return-low-risk-can-buy
 - believes the best trader is the one with the highest daily sharpe ratio at the end of the year
 - trading volume forms a U-shaped curve, most at the open of the day and at the close
 - risk is always bigger than you think. e.g. in 1987/89 black monday crash the statistical chances of that are less than 0, but it was still enough to happen and wipe people out 
+- he still gets angry when he loses money, although he considers it irrational and it doesn't affect his trading, he believes it's just something that you never completely get over
