@@ -13,7 +13,7 @@ Steve Burns
 
 Jason Shapiro
 * 0.7% risk per trade
-* 20% target vol
+* 10-20% target vol
 * 34% return
 * 16.1% maxDD
 
