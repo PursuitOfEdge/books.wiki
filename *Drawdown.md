@@ -26,7 +26,7 @@ Bruce Kovner
 * 1-2% risk per trade (5-10% is too much)
 
 Michael Marcus
-* 5% risk in one idea 
+* 5% risk in one "idea" (which could be multiple positions from different strategies) 
 
 Tom Basso
 * 1-3% risk per trade
