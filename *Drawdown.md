@@ -54,6 +54,7 @@ Citadel and Schoenfeld
 * 1-2% tighter than Millennium
 
 https://www.wallstreetoasis.com/forum/hedge-fund/multistrat-terms-for-pms
+
 Millennium Macro
 * 18%; 2.5/5/7%
 
