@@ -45,7 +45,7 @@ Ed Seykota
 * 1% risk per trade
 
 Peter Brandt
-* writes 3% risk per trade max, but personally uses 0.5% himself
+* writes more than 3% risk per trade then plan to go bust, and personally uses 0.5% himself
 
 ___
 
