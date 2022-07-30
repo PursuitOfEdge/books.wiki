@@ -33,6 +33,7 @@ Tom Basso
 * 6% was biggest loss ever on silver
 
 Michael Platt
+* 0.25% risk per trade
 * 14% return
 * 5% max dd discretionary, 3% max dd flagship fund
 
@@ -56,6 +57,7 @@ Balyasny Macro
 * 16%; 1/5/10%
 
 Bluecrest
+* ; _/3/6%
 * most have a 0-1.5 sharpe, 2 is good but not incredible, real outliers are 3+. less than 5% of top traders at all banks have hit 3+
 * stat arb requirement is 2+
 
