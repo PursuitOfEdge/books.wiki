@@ -73,5 +73,3 @@ https://www.buysidehustle.com/the-basics-of-working-at-a-multi-manager-hedge-fun
 * relative neutral, 50% long/short
 * usually only deploy 60% of capital at a time
 * aim to make 1-5% per year
-* 
-
