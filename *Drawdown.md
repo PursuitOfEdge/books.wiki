@@ -36,6 +36,9 @@ Michael Platt
 * 14% return
 * 5% max dd discretionary, 3% max dd flagship fund
 
+Warren Buffett
+* 0.76 sharpe vs. the 0.5 market sharpe
+
 ___
 
 payout; maximum daily var/halved/fired
