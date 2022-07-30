@@ -15,3 +15,13 @@ Jason Shapiro
 * 20% target vol
 * 34% return
 * 16.1% maxDD
+
+___
+
+payout; maximum daily var/halved/fired
+
+Millennium Macro
+* 18%; 2.5/5/7%
+
+Balyasny Macro
+* 16%; 1/6/5%
