@@ -20,8 +20,14 @@ ___
 
 payout; maximum daily var/halved/fired
 
+Millennium standard deal
+* start $100m, halved at $5m, fired at %10m
+
+* Citadel and Schoenfeld are is 1-2% tighter than Millennium
+
 Millennium Macro
 * 18%; 2.5/5/7%
 
 Balyasny Macro
 * 16%; 1/5/10%
+
