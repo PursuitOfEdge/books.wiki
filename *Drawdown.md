@@ -29,7 +29,7 @@ Michael Marcus
 * 5% risk in one idea 
 
 Tom Basso
-* 2% risk per trade
+* 1-3% risk per trade
 * 6% was biggest loss ever on silver
 
 ___
