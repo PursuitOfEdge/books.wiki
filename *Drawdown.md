@@ -34,7 +34,7 @@ Tom Basso
 
 Michael Platt
 * 14% return
-* 5% max dd
+* 5% max dd discretionary, 3% max dd flagship fund
 
 ___
 
