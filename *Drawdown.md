@@ -18,6 +18,12 @@ Jason Shapiro
 * 34% return
 * 16.1% maxDD
 
+Paul Tudor Jones
+* 10% max drawdown
+
+Bruce Kovner
+* 1-2% risk per trade (5-10% is too much)
+
 ___
 
 payout; maximum daily var/halved/fired
