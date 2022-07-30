@@ -24,4 +24,4 @@ Millennium Macro
 * 18%; 2.5/5/7%
 
 Balyasny Macro
-* 16%; 1/6/5%
+* 16%; 1/5/10%
