@@ -54,6 +54,7 @@ Balyasny Macro
 
 Bluecrest
 * most have a 0-1.5 sharpe, 2 is good but not incredible, real outliers are 3+. less than 5% of top traders at all banks have hit 3+
+* stat arb requirement is 2+
 
 just have to make low single-digit returns even 2-3% is enough with high liquidity that works at size
 
