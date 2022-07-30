@@ -40,6 +40,10 @@ Michael Platt
 Warren Buffett
 * 0.76 sharpe vs. the 0.5 market sharpe
 
+Ed Seykota
+* only speculate with 10% of liquid net worth
+* 1% risk per trade
+
 ___
 
 payout; maximum daily var/halved/fired
