@@ -12,6 +12,7 @@ Steve Burns
 * 20% return + single-digit drawdown + less than 1 hour a day to operate = holy grail
 
 Jason Shapiro
+* 0.7% risk per trade
 * 20% target vol
 * 34% return
 * 16.1% maxDD
