@@ -1,7 +1,7 @@
 Monroe Trout
 * 1.5% risk per trade
-* 4% max dd in a day
-* 10% max dd in a month
+* 4% max dd / day
+* 10% max dd / month
 * 10% max dd overall
 
 Larry Hite
@@ -9,7 +9,7 @@ Larry Hite
 
 Steve Burns
 * 1-2% risk per trade
-* 5% max dd per month
+* 5% max dd / month
 * 20% return + single-digit drawdown + less than 1 hour a day to operate = holy grail
 
 Jason Shapiro
