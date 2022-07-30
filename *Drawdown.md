@@ -8,6 +8,7 @@ Larry Hite
 * 1% risk per trade
 
 Steve Burns
+* 1-2% risk per trade
 * 5% max dd per month
 * 20% return + single-digit drawdown + less than 1 hour a day to operate = holy grail
 
