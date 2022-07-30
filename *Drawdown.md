@@ -65,8 +65,13 @@ Bluecrest
 * 0 negative years
 
 general
-- just have to make low single-digit returns even 2-3% is enough with high liquidity that works at size
-- low vol and low return can have sharpe 1, leverage to any risk within reason. some PMs have a vol of 3%, return of 4$, correl of 0, and make millions
+* just have to make low single-digit returns even 2-3% is enough with high liquidity that works at size
+* low vol and low return can have sharpe 1, leverage to any risk within reason. some PMs have a vol of 3%, return of 4$, correl of 0, and make millions
 
-
+https://www.buysidehustle.com/the-basics-of-working-at-a-multi-manager-hedge-fund/
+* ~2.5-5% drawdown
+* relative neutral, 50% long/short
+* usually only deploy 60% of capital at a time
+* aim to make 1-5% per year
+* 
 
