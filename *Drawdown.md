@@ -24,6 +24,9 @@ Paul Tudor Jones
 Bruce Kovner
 * 1-2% risk per trade (5-10% is too much)
 
+Michael Markus
+* 5% risk in one idea 
+
 ___
 
 payout; maximum daily var/halved/fired
