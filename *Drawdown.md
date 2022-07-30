@@ -20,6 +20,7 @@ Jason Shapiro
 
 Paul Tudor Jones
 * 10% max drawdown
+* 1:5 RR
 
 Bruce Kovner
 * 1-2% risk per trade (5-10% is too much)
