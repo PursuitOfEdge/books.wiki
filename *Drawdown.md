@@ -19,7 +19,7 @@ Jason Shapiro
 * 16.1% maxDD
 
 Paul Tudor Jones
-* 10% max drawdown
+* 10% max dd
 * 1:5 RR
 
 Bruce Kovner
@@ -31,6 +31,10 @@ Michael Marcus
 Tom Basso
 * 1-3% risk per trade
 * 6% was biggest loss ever on silver
+
+Michael Platt
+* 14% return
+* 5% max dd
 
 ___
 
