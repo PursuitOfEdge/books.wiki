@@ -44,6 +44,9 @@ Ed Seykota
 * only speculate with 10% of liquid net worth
 * 1% risk per trade
 
+Peter Brandt
+* writes 3% risk per trade max, but personally uses 0.5% himself
+
 ___
 
 payout; maximum daily var/halved/fired
