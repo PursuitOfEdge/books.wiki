@@ -64,6 +64,7 @@ Bluecrest
 * most have a 0-1.5 sharpe, 2 is good but not incredible, real outliers are 3+. less than 5% of top traders at all banks have hit 3+
 * 0 negative years
 
+general
 - just have to make low single-digit returns even 2-3% is enough with high liquidity that works at size
 - low vol and low return can have sharpe 1, leverage to any risk within reason. some PMs have a vol of 3%, return of 4$, correl of 0, and make millions
 
