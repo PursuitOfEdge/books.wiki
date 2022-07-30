@@ -31,3 +31,7 @@ Millennium Macro
 Balyasny Macro
 * 16%; 1/5/10%
 
+just have to make low single-digit returns even 2-3% is enough with high liquidity that works at size
+
+
+
