@@ -54,7 +54,10 @@ Duomo
 * 2% risk per trade
 
 Jack Schwager
-* wrote when Market Wizards 1 came out and Larry HIte recommended 1% risk per trade, that seemed conservative to him. but now he thinks that's extremely aggressive and only uses .10% 
+* wrote when Market Wizards 1 came out and Larry Hite recommended 1% risk per trade, that seemed conservative to him. but now he thinks that's extremely aggressive and only uses .10% 
+
+Bill Lipschutz
+* 1:3 RR for short-term trades, 1:5 RR for long-term trades
 
 ___
 
