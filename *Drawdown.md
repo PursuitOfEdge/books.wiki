@@ -52,6 +52,10 @@ Charlie Burton
 
 Duomo
 * 2% risk per trade
+
+Jack Schwager
+* wrote when Market Wizards 1 came out and Larry HIte recommended 1% risk per trade, that seemed conservative to him. but now he thinks that's extremely aggressive and only uses .10% 
+
 ___
 
 payout; maximum daily var/halved/fired
