@@ -48,7 +48,7 @@ Peter Brandt
 * writes if more than 3% risk per trade then plan to go bust, and personally uses only 0.5% himself
 
 Charlie Burton
-* no more than 3% risk per trade
+* no more than 2-3% risk per trade
 
 Duomo
 * 2% risk per trade
@@ -99,3 +99,24 @@ https://www.youtube.com/watch?v=YXSwLaXnjGg&ab_channel=InstituteofTrading
 * market-neutral e.g. 25 positions long + 25 positions short
 * 2% max position size
 * aim for 20% return with 15% vol = 1.33 sharpe
+
+___
+
+FTMO
+* 10% max dd
+* 5% max daily loss
+
+5%ers
+* 4-6% max dd
+* 2% risk per trade
+
+Earn2Trade
+* 10% max dd
+
+SMB Capital
+* 2% max daily loss
+
+---
+https://tradethatswing.com/setting-a-daily-loss-limit-when-day-trading/
+* 2-3% max daily loss, 3% is the most anyone should be losing in a single day; 1% risk per trade
+* if beginner: 0.25-5% risk per trade, daily loss limit 1.5%
