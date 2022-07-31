@@ -45,8 +45,10 @@ Ed Seykota
 * 1% risk per trade
 
 Peter Brandt
-* writes more than 3% risk per trade then plan to go bust, and personally uses 0.5% himself
+* writes if more than 3% risk per trade then plan to go bust, and personally uses only 0.5% himself
 
+Charlie Burton
+* no more than 3% risk per trade
 ___
 
 payout; maximum daily var/halved/fired
