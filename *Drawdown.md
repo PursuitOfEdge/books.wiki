@@ -115,6 +115,7 @@ Earn2Trade
 
 SMB Capital
 * 2% max daily loss
+* start at $500 max daily loss, every 2 weeks get bumped up or down
 
 ---
 https://tradethatswing.com/setting-a-daily-loss-limit-when-day-trading/
