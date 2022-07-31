@@ -49,6 +49,9 @@ Peter Brandt
 
 Charlie Burton
 * no more than 3% risk per trade
+
+Duomo
+* 2% risk per trade
 ___
 
 payout; maximum daily var/halved/fired
