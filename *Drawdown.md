@@ -82,3 +82,8 @@ https://www.buysidehustle.com/the-basics-of-working-at-a-multi-manager-hedge-fun
 * relative neutral, 50% long/short
 * usually only deploy 60% of capital at a time
 * aim to make 1-5% per year
+
+https://www.youtube.com/watch?v=YXSwLaXnjGg&ab_channel=InstituteofTrading
+* market-neutral e.g. 25 positions long + 25 positions short
+* 2% max position size
+* aim for 20% return with 15% vol = 1.33 sharpe
