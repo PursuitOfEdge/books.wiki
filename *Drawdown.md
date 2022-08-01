@@ -105,6 +105,15 @@ https://www.wallstreetoasis.com/forum/hedge-fund/performance-of-the-best-pms-at-
 * 2-3% vol, 4-6% return = 2 sharpe, fired at 5% max dd
 * 2% is a solid year for market neutral strategy, 4% is exceptional by maybe only 5% of teams
 
+https://www.wallstreetoasis.com/forum/hedge-fund/what-ive-learned-about-hedge-fund-structure-and-compensation
+* 1.5/2.5/5% dd limits
+
+https://www.wallstreetoasis.com/forum/job-search/tried-to-start-my-own-fund-not-really-working-out-what-should-i-do-from-here
+* 1.5 year track record
+* under 5% max dd
+* 1.5+ sharpe
+* 2008/2009 max dd under 10%
+
 ___
 
 FTMO
