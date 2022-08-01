@@ -60,6 +60,9 @@ Jack Schwager
 Bill Lipschutz
 * 1:3 RR for short-term trades, 1:5 RR for long-term trades
 
+Mark Minervini
+* on average you should not be risking more than 1.5% per trade; 2.5% max if you are experienced and really on top of things
+
 ___
 
 payout; maximum daily var/halved/fired
