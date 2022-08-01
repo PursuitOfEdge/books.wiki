@@ -23,7 +23,8 @@ Paul Tudor Jones
 * 1:5 RR
 
 Bruce Kovner
-* 1-2% risk per trade (5-10% is too much)
+* no more than 1% risk per trade personally
+* recommends 1-2% risk per trade (5-10% that novices try to use is too much)
 
 Michael Marcus
 * 5% risk in one "idea" (which could be multiple positions from different strategies) 
