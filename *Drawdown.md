@@ -145,6 +145,10 @@ SMB Capital
 * 2% max daily loss
 * start at $500 max daily loss, every 2 weeks get bumped up or down
 
+Topstep
+* 2% max daily loss
+* 3% trailing max drawdown
+
 ---
 
 https://tradethatswing.com/setting-a-daily-loss-limit-when-day-trading/
