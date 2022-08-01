@@ -137,6 +137,14 @@ https://www.wallstreetoasis.com/forum/trading/do-i-have-a-good-strategy
 * typically 1/5/10% or 1/4/8%
 * most large equity market neutral quant funds go for 3-6%
 
+https://www.mondrian-alpha.com/articles/macro/millennium-year-in-review#:~:text=Max%20drawdown%20is%202x30%20and,capital%20in%20any%20given%20timeframe.
+* 3-4% average vol per strategy
+* 4-5% max cumulative drawdown, capital is halved after first time hit, then reduced to 3% for next cycle
+* VaR limit 1.75-2.5%
+* 4.75-6% stop losses
+* 4% max drawdown
+* deploy 60-75% of allocated capital
+
 ___
 
 FTMO
