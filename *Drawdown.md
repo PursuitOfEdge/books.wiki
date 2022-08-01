@@ -80,11 +80,12 @@ Citadel and Schoenfeld
 
 https://www.wallstreetoasis.com/forum/hedge-fund/multistrat-terms-for-pms
 
-Millennium Macro
-* 18%; 2.5/5/7%
-
-Balyasny Macro
-* 16%; 1/5/10%
+* Millennium Macro
+  * 18%; 2.5/5/7%
+* Balyasny Macro
+  * 16%; 1/5/10%
+* Bluecrest
+  * 3-4.5% max dd
 
 https://www.wallstreetoasis.com/forum/hedge-fund/balyasny-asset-management
 Balyasny
