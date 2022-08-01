@@ -165,6 +165,7 @@ My Forex Funds
 
 Earn2Trade
 * 10% max dd
+* 3.55% EOD dd, 2.2% daily loss limit
 
 SMB Capital
 * 2% max daily loss
