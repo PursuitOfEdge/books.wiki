@@ -128,6 +128,9 @@ https://www.wallstreetoasis.com/forum/hedge-fund/ask-me-anything-buy-side-system
 * 1-1.5% vol
 * 2-3% max dd, fired at 5%
 
+https://www.joincolossus.com/episodes/36513013/balyasny-building-a-better-model?tab=transcript
+* aim for 7% annualized vol, 2 sharpe
+
 ___
 
 FTMO
