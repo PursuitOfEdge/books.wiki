@@ -65,6 +65,9 @@ Mark Minervini
 
 Daljit Dhaliwal
 * cut in half at 5%, cut in half again at 8%, stop trading at 15%
+
+William Eckhardt
+* no more than 2-2.5% risk per trade
 ___
 
 payout; maximum daily var/halved/fired
