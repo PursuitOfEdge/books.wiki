@@ -63,6 +63,8 @@ Bill Lipschutz
 Mark Minervini
 * on average you should not be risking more than 1.5% per trade; 2.5% max if you are experienced and really on top of things
 
+Daljit Dhaliwal
+* cut in half at 5%, cut in half again at 8%, stop trading at 15%
 ___
 
 payout; maximum daily var/halved/fired
