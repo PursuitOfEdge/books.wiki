@@ -177,6 +177,9 @@ Warrior Trading
 OneUpTrader
 * 2.65% max daily loss
 
+DTTW
+* 2% risk per trade
+
 ---
 
 https://tradethatswing.com/setting-a-daily-loss-limit-when-day-trading/
