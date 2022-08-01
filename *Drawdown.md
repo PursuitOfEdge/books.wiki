@@ -149,6 +149,9 @@ https://www.mondrian-alpha.com/articles/macro/millennium-year-in-review#:~:text=
 * 4% max drawdown
 * deploy 60-75% of allocated capital
 
+https://www.wallstreetoasis.com/forum/hedge-fund/starting-off-a-pa-riskdrawdown-limits
+* starting drawdown limit should be the stdev of the asset class e.g. long-only equities is ~16% so at 2x leverage the drawdown limit is half of that = 8%
+
 ___
 
 FTMO
