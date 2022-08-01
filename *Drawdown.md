@@ -189,8 +189,6 @@ OneUpTrader
 DTTW
 * 2% risk per trade
 
----
-
 https://tradethatswing.com/setting-a-daily-loss-limit-when-day-trading/
 * 2-3% max daily loss, 3% is the most anyone should be losing in a single day; 1% risk per trade
 * if beginner: 0.25-5% risk per trade, daily loss limit 1.5%
