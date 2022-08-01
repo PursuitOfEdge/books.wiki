@@ -162,6 +162,21 @@ Topstep
 * 2% max daily loss
 * 3% trailing max drawdown
 
+LMI
+* 2% max daily loss
+
+Chasing Returns
+* 5% max daily loss
+
+CME Group
+* 2% risk per trade
+
+Warrior Trading
+* 1% risk per trade
+
+OneUpTrader
+* 2.65% max daily loss
+
 ---
 
 https://tradethatswing.com/setting-a-daily-loss-limit-when-day-trading/
