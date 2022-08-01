@@ -131,6 +131,9 @@ https://www.wallstreetoasis.com/forum/hedge-fund/ask-me-anything-buy-side-system
 https://www.joincolossus.com/episodes/36513013/balyasny-building-a-better-model?tab=transcript
 * aim for 7% annualized vol, 2 sharpe
 
+https://www.wallstreetoasis.com/forum/trading/do-i-have-a-good-strategy
+* typically 1/5/10% or 1/4/8%
+
 ___
 
 FTMO
