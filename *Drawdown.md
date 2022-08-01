@@ -133,6 +133,7 @@ https://www.joincolossus.com/episodes/36513013/balyasny-building-a-better-model?
 
 https://www.wallstreetoasis.com/forum/trading/do-i-have-a-good-strategy
 * typically 1/5/10% or 1/4/8%
+* most large equity market neutral quant funds go for 3-6%
 
 ___
 
