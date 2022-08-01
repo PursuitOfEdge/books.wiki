@@ -130,6 +130,10 @@ FTMO
 * 10% max dd
 * 5% max daily loss
 
+My Forex Funds
+* 12% max dd
+* 5% max daily loss
+
 5%ers
 * 4-6% max dd
 * 2% risk per trade
