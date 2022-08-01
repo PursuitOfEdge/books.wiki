@@ -80,6 +80,10 @@ Millennium Macro
 Balyasny Macro
 * 16%; 1/5/10%
 
+https://www.wallstreetoasis.com/forum/hedge-fund/balyasny-asset-management
+Balyasny
+* _/2.5/5%
+
 Bluecrest
 * ; _/3/6%
 * most have a 0-1.5 sharpe, 2 is good but not incredible, real outliers are 3+. less than 5% of top traders at all banks have hit 3+
@@ -113,6 +117,12 @@ https://www.wallstreetoasis.com/forum/job-search/tried-to-start-my-own-fund-not-
 * under 5% max dd
 * 1.5+ sharpe
 * 2008/2009 max dd under 10%
+
+https://www.wallstreetoasis.com/forum/hedge-fund/ask-me-anything-buy-side-systematic-quant
+* live sharpe 2-3
+* backtest sharpe 4-5
+* 1-1.5% vol
+* 2-3% max dd, fired at 5%
 
 ___
 
