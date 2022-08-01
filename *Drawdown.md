@@ -100,6 +100,11 @@ https://www.youtube.com/watch?v=YXSwLaXnjGg&ab_channel=InstituteofTrading
 * 2% max position size
 * aim for 20% return with 15% vol = 1.33 sharpe
 
+https://www.wallstreetoasis.com/forum/hedge-fund/performance-of-the-best-pms-at-mms
+* max dd = X; vol = X/2; 2+ sharpe if stellar year, PnL = X
+* 2-3% vol, 4-6% return = 2 sharpe, fired at 5% max dd
+* 2% is a solid year for market neutral strategy, 4% is exceptional by maybe only 5% of teams
+
 ___
 
 FTMO
