@@ -208,3 +208,7 @@ https://tradethatswing.com/setting-a-daily-loss-limit-when-day-trading/
 
 https://www.thebalance.com/why-day-traders-need-daily-stop-loss-1031384
 * 3% max daily loss
+
+https://help.darwinex.com/var
+Darwinex
+* 6.5% monthly VaR
