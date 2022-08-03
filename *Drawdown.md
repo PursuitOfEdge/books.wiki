@@ -68,12 +68,16 @@ Daljit Dhaliwal
 
 William Eckhardt
 * no more than 2-2.5% risk per trade (the Turtles used 2%)
+
+https://abnormalreturns.com/2012/06/13/ed-thorp-on-trend-following-an-excerpt-from-hedge-fund-market-wizards/
+Ed Thorpe
+* drawdown of 5-10% start reducing positions by an additional 1%. 20% would have been shut off. maxdd got to 14-15% which they were trading 1/3 of original size
 ___
 
 payout; maximum daily var/halved/fired
 
 Millennium standard deal
-* start $100m, halved at 5%=$5m, fired at 10%=$10m
+* start $100m, halved at 5%=$5m, fired at 10%=$10m, this is to restrict a manager's loss to 7.5%
 
 stat/vol arb
 * typically require 3-5% max drawdown and 2+ sharpe
@@ -88,7 +92,7 @@ https://www.wallstreetoasis.com/forum/hedge-fund/multistrat-terms-for-pms
 * Balyasny Macro
   * 16%; 1/5/10%
 * Bluecrest
-  * 3-4.5% max dd
+  * 3-4.5% max dd to get cut in half, lose another 3% and get fired. this is to restrict a manager's loss to 10%
 
 https://www.wallstreetoasis.com/forum/hedge-fund/balyasny-asset-management
 Balyasny
