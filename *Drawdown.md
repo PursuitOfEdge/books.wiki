@@ -210,5 +210,7 @@ https://www.thebalance.com/why-day-traders-need-daily-stop-loss-1031384
 * 3% max daily loss
 
 https://help.darwinex.com/var
+https://coda.io/@darwinex/pivot/risk-benchmark-3
 Darwinex
-* 6.5% monthly VaR, 22.5% ann, 1.45% daily
+* 6.5% monthly VaR, 22.5% ann, 1.45% daily, this is also the average of the SP500 index
+* drawdowns above 10% investors start to sell, at 15-18% they sell 50% of their investment, so 10% max is bearable for most
