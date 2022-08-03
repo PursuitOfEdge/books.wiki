@@ -211,4 +211,4 @@ https://www.thebalance.com/why-day-traders-need-daily-stop-loss-1031384
 
 https://help.darwinex.com/var
 Darwinex
-* 6.5% monthly VaR
+* 6.5% monthly VaR, 22.5% ann, 1.45% daily
