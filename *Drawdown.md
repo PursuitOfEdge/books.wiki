@@ -72,7 +72,10 @@ William Eckhardt
 https://abnormalreturns.com/2012/06/13/ed-thorp-on-trend-following-an-excerpt-from-hedge-fund-market-wizards/
 Ed Thorpe
 * drawdown of 5-10% start reducing positions by an additional 1%. 20% would have been shut off. before hitting 20%, should realize the system is not as good as it seems and shouldn't be traded. maxdd got to 14-15% which they were trading 1/3 of original size. 
-* 1/10 or 1/20 Kelly
+* 1/10 or 1/20 Kelly for trend following
+
+Tom Dante
+* 2% risk per trade
 
 ___
 
