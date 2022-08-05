@@ -1,6 +1,6 @@
 Monroe Trout
 * 1.5% risk per trade
-* 4% max dd / day
+* 4% max dd / day (was only hit twice in 2 years)
 * 10% max dd / month
 * 10% max dd overall
 
