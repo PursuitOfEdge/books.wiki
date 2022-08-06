@@ -221,3 +221,8 @@ Darwinex
 Apteros
 * 8% max drawdown
 * 3% daily loss limit
+
+SMB Equities Tryout
+* 1.333% daily loss limit, 3 exceptions per month, 7 exceptions total
+* 6.666% max drawdown
+* less than 0.5% risk per trade
