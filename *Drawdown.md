@@ -9,6 +9,7 @@ Larry Hite
 
 Steve Burns
 * 1-2% risk per trade
+  * recommends 2% risk per trade at $10k, 1% risk per trade at $50k, 0.5% risk per trade at $100k
 * 5% max dd / month
 * 20% return + single-digit drawdown + less than 1 hour a day to operate = holy grail
 
